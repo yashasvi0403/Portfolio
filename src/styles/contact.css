@@ -1,0 +1,309 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap');
+
+.contactPage{
+
+min-height:100vh;
+
+padding:140px 8% 80px;
+
+background:var(--bg);
+
+font-family:'Poppins',sans-serif;
+
+color:var(--text);
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+transition:0.4s ease;
+}
+
+/* HERO */
+
+.contactHero{
+
+text-align:center;
+
+max-width:950px;
+
+margin-bottom:60px;
+}
+
+.contactHero h1{
+
+font-size:70px;
+
+font-weight:800;
+
+line-height:1.15;
+
+margin-bottom:22px;
+
+font-family:'Space Grotesk',sans-serif;
+
+color:var(--text);
+}
+
+.contactHero p{
+
+font-size:21px;
+
+line-height:1.8;
+
+color:var(--sub);
+}
+
+/* MAIN BOX */
+
+.contactBox{
+
+width:100%;
+
+max-width:650px;
+
+background:var(--card);
+
+border:1px solid var(--border);
+
+backdrop-filter:blur(18px);
+
+border-radius:30px;
+
+padding:45px;
+
+display:flex;
+
+flex-direction:column;
+
+gap:28px;
+
+box-shadow:0 10px 40px rgba(0,0,0,0.25);
+
+transition:0.4s ease;
+}
+
+/* ITEM */
+
+.contactItem{
+
+display:flex;
+
+align-items:center;
+
+gap:22px;
+
+padding:18px 20px;
+
+border-radius:20px;
+
+background:rgba(255,255,255,0.03);
+
+transition:0.4s ease;
+}
+
+.contactItem:hover{
+
+transform:translateX(8px);
+
+background:rgba(255,255,255,0.06);
+}
+
+/* ICON */
+
+.iconBox{
+
+width:72px;
+height:72px;
+
+border-radius:20px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:28px;
+
+background:linear-gradient(
+135deg,
+#2563eb,
+#a855f7
+);
+
+color:white;
+
+box-shadow:0 8px 25px rgba(99,102,241,0.25);
+
+flex-shrink:0;
+}
+
+/* TEXT */
+
+.contactInfo h2{
+
+font-size:28px;
+
+margin-bottom:4px;
+
+font-weight:700;
+
+font-family:'Space Grotesk',sans-serif;
+
+color:var(--text);
+}
+
+.contactInfo p{
+
+font-size:18px;
+
+color:var(--sub);
+}
+
+/* SOCIAL */
+
+.socialArea{
+
+display:flex;
+
+gap:22px;
+
+margin-top:40px;
+
+justify-content:center;
+}
+
+.socialArea a{
+
+width:62px;
+height:62px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:24px;
+
+border-radius:18px;
+
+background:var(--card);
+
+border:1px solid var(--border);
+
+color:var(--text);
+
+transition:0.4s ease;
+
+text-decoration:none;
+}
+
+.socialArea a:hover{
+
+transform:translateY(-6px);
+
+background:linear-gradient(
+135deg,
+#2563eb,
+#a855f7
+);
+
+color:white;
+}
+
+/* BUTTON */
+
+.hireBtn{
+
+margin-top:35px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:12px;
+
+padding:18px 38px;
+
+border-radius:18px;
+
+text-decoration:none;
+
+font-size:18px;
+
+font-weight:600;
+
+color:white;
+
+background:linear-gradient(
+135deg,
+#2563eb,
+#a855f7
+);
+
+transition:0.4s ease;
+
+box-shadow:0 10px 30px rgba(99,102,241,0.25);
+}
+
+.hireBtn:hover{
+
+transform:translateY(-5px) scale(1.03);
+
+box-shadow:0 15px 35px rgba(99,102,241,0.35);
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.contactHero h1{
+
+font-size:42px;
+}
+
+.contactHero p{
+
+font-size:17px;
+}
+
+.contactBox{
+
+padding:28px;
+}
+
+.contactItem{
+
+padding:16px;
+}
+
+.iconBox{
+
+width:60px;
+height:60px;
+
+font-size:22px;
+}
+
+.contactInfo h2{
+
+font-size:22px;
+}
+
+.contactInfo p{
+
+font-size:15px;
+}
+
+.socialArea{
+
+justify-content:center;
+}
+
+}
