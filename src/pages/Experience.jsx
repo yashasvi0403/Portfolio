@@ -17,7 +17,7 @@ desc:"Worked on real-world software applications, optimized workflows, collabora
 },
 
 {
-company:"Buyout Software Solutions",
+company:"Buoyant Software Solutions",
 
 role:"Frontend Development Intern",
 
